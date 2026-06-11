@@ -51,37 +51,6 @@ Project01-Frontend-Expense-Tracker
 │
 └── README.md
 
-## 📸 Screenshots
-
-### Dashboard
-
-![Dashboard](docs/Screenshots/01-dashboard.png)
-
-### Add Transaction
-
-![Add Transaction](docs/Screenshots/02-add-transaction.png)
-
-### Transactions
-
-![Transactions](docs/Screenshots/03-transactions.png)
-
-### Edit Transaction
-
-![Edit Transaction](docs/Screenshots/04-edit-transaction.png)
-
-### Category Summary
-
-![Category Summary](docs/Screenshots/05-category-summary.png)
-
-### Local Storage Persistence
-
-![Local Storage](docs/Screenshots/06-localstorage.png)
-
-
-### Complete Dashboard
-
-![Complete Dashboard](docs/Screenshots/07-complete-dashboard.png)
-
 
 ## ▶️ How to Run
 
