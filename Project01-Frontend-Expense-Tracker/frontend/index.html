@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="container">
+
+   <h1>
+  <span class="icon">💰</span>
+  Expense Tracker
+</h1>
+    <h3>Track your spending. Grow your savings.</h3>
+
+<p>Small savings today, big dreams tomorrow.</p>
+
+    <div class="summary">
+
+        <div class="card balance-card">
+  <h3>💳 Balance</h3>
+  <p id="balance">₹0</p>
+</div>
+
+<div class="card income-card">
+  <h3>💰 Income</h3>
+  <p id="income">₹0</p>
+</div>
+
+<div class="card expense-card">
+  <h3>💸 Expense</h3>
+  <p id="expense">₹0</p>
+</div>
+
+    </div>
+
+    <div class="form">
+
+        <input type="number" placeholder="Amount">
+
+        <select id="type">
+            <option value="">Select Type</option>
+            <option value="Income">Income</option>
+            <option value="Expense">Expense</option>
+        </select>
+
+        <select id="category">
+             <option value="Select Category">Select Category</option>
+  <option value="Food">Food</option>
+  <option value="Travel">Travel</option>
+  <option value="Bills">Bills</option>
+  <option value="Shopping">Shopping</option>
+  <option value="Entertainment">Entertainment</option>
+  <option value="Health">Health</option>
+  <option value="Education">Education</option>
+  <option value="Others">Others</option>
+</select>
+
+        <input type="text" placeholder="Note">
+
+        <button>Add Transaction</button>
+
+    </div>
+
+    <h2>Transactions</h2>
+
+    <div id="transaction-list">
+        No Transactions Yet
+    </div>
+
+    <h2>Category Summary</h2>
+
+    <div id="category-summary">
+        No Data Available
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

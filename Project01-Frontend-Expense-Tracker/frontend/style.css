@@ -1,0 +1,165 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial, sans-serif;
+background:#f4f7fc;
+padding:20px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+}
+
+h1{
+text-align:center;
+margin-bottom:10px;
+background:linear-gradient(
+90deg,
+#4f46e5,
+#7c3aed
+);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+.icon{
+  -webkit-text-fill-color:initial;
+  color:#f39c12;
+}
+
+h2{
+margin-top:30px;
+margin-bottom:15px;
+}
+
+h3{
+text-align:center;
+color:#666;
+margin-bottom:10px;
+}
+
+p{
+text-align:center;
+margin-bottom:20px;
+color:#666;
+}
+
+.summary{
+display:flex;
+gap:15px;
+margin-bottom:20px;
+flex-wrap:wrap;
+}
+
+.card{
+flex:1;
+min-width:200px;
+padding:20px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card p{
+font-size:28px;
+font-weight:bold;
+margin-top:10px;
+}
+
+.balance-card{
+background:#3498db;
+}
+
+.income-card{
+background:#2ecc71;
+}
+
+.expense-card{
+background:#e74c3c;
+}
+
+.balance-card h3,
+.balance-card p,
+.income-card h3,
+.income-card p,
+.expense-card h3,
+.expense-card p{
+color:white;
+}
+
+.form{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+display:flex;
+flex-direction:column;
+gap:12px;
+margin-bottom:20px;
+}
+
+input,
+select,
+button{
+padding:12px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+button{
+background:linear-gradient(
+90deg,
+#4f46e5,
+#7c3aed
+);
+color:white;
+border:none;
+cursor:pointer;
+font-weight:bold;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.03);
+}
+
+#transaction-list div{
+background:white;
+margin:15px 0;
+padding:15px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+#transaction-list div:hover{
+transform:scale(1.02);
+}
+
+#category-summary{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+margin-top:10px;
+}
+
+@media(max-width:768px){
+
+.summary{
+flex-direction:column;
+}
+
+.card{
+width:100%;
+}
+
+}
